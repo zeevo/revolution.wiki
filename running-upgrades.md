@@ -43,6 +43,7 @@ sudo chmod -R 0755 .
 sudo chmod -R 0775 ./assets
 sudo chmod -R 0775 ./core/cache
 
+chown -R <<<siteusername>>> *  (if you ran the copy as root)
 
 mv setup .setup
 cp core/ht.access .setup/.htaccess
