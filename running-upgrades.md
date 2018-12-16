@@ -14,10 +14,14 @@
 \cp -fr ../modx-2.4.0-pl/* ./
 \cp -fr ../modx-2.5.0-pl/* ./
 \cp -fr ../modx-2.6.0-pl/* ./
+
 \cp -fr ../modx-2.2.1-pl/* ./
 
+
 sudo chmod -R 0777 .
+
 rm -rf core/cache/*
+
 
 
 //- if deploying via git
@@ -39,9 +43,13 @@ rm -rf core/cache/*
 //run setup in browser
 
 //AFTER UPGRADE
+
 sudo chmod -R 0755 .
+
 sudo chmod -R 0775 ./assets
+
 sudo chmod -R 0775 ./core/cache
+
 
 chown -R <<<siteusername>>> *  (if you ran the copy as root)
 
